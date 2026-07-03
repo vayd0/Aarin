@@ -28,6 +28,14 @@ const works = [
     image: "/cover/agonie_cover.png",
     audio: "/audio/agonie.mp3",
   },
+  {
+    name: "Mr.Nobody",
+    category: "Sound Identity",
+    year: "2026",
+    by: ["6ilverr"],
+    image: "/cover/mr_nobody_cover.png",
+    audio: "/audio/mr_nobody.wav",
+  },
 ];
 
 export default function SelectedWork() {
